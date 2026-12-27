@@ -14,7 +14,7 @@ nav{display:flex;gap:1.2rem}
 .sub{margin-top:.3rem;font-size:1.05rem}
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.4rem}
 .soon,.btn{padding:.8rem 1.4rem;border-radius:.8rem;font-weight:700}
-.soon{background:var(--navy);color:#fff}
+.soon{background:var(--navy);color:#fff;text-decoration:none;box-shadow:0 4px 0 #0b1d33}
 .btn{background:var(--green);color:#fff;text-decoration:none;box-shadow:0 4px 0 #1d5e1d}
 .wrap{max-width:68rem;margin:0 auto;padding:3rem 1rem}
 h2{font-size:1.9rem;color:var(--navy);line-height:1.2;margin-bottom:.8rem}
