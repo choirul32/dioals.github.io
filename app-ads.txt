@@ -270,6 +270,12 @@ smartadserver.com, 3864, RESELLER
 conversantmedia.com, 100141, RESELLER, 03113cd04947736d
 eskimi.com, 2020001214, RESELLER
 adverty.com, 2740-3775, DIRECT, 2b1a2f9cd997fcab
+# Adverty resellers added from Adverty's ads.txt (Dio 2026-12-27)
+flashb.id, d4c7a4b6-1a4c-5ec3-b8c8-fceebdaa08c8, RESELLER
+kueez.com, 4e6bcaa6797e0019a2362406888380d6, RESELLER
+lijit.com, 481061, RESELLER, fafdf38b16bf6b2b #sovrn
+smilewanted.com, 5291, RESELLER
+trustedstack.com, TSRD84SGD, RESELLER
 loopme.com, 11498, RESELLER, 6c8d5f95897a5a3b
 triplelift.com, 14674, RESELLER, 6c33edb13117fd86
 triplelift.com, 14699, RESELLER, 6c33edb13117fd86
