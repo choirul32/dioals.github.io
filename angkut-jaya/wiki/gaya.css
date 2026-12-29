@@ -195,3 +195,4 @@ main .kelompok{padding-block:3.2rem}
 .tabel th,.tabel td{padding:.9rem 1.2rem .9rem 0;border-bottom:3px solid #d6e2ee;vertical-align:top}
 .tabel th{font-weight:800}
 @media (max-width:40rem){.tabel thead{display:none}.tabel tr{display:block;padding:.9rem 0;border-bottom:3px solid #d6e2ee}.tabel td{display:block;border:0;padding:.1rem 0}.tabel td:first-child{font-weight:800}}
+.layar{margin:1.8rem 0 0;max-width:34rem}.layar img{width:100%;border-radius:.9rem}
