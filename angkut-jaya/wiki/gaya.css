@@ -154,7 +154,8 @@ main .kelompok{padding-block:3.2rem}
 .orang-orang .muka img{width:100%;transition:transform .15s}
 .orang-orang a:hover img{transform:scale(1.05)}
 .orang-orang a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.15em}
-.muka.huruf{place-items:center;font:400 6rem/1 Lilita,sans-serif;color:#fff}
+.orang-orang .siluet{position:relative;place-items:end center;background:radial-gradient(circle at 50% 41%,rgba(20,33,61,.5) 0 19%,transparent 19.6%),radial-gradient(ellipse 40% 42% at 50% 104%,rgba(20,33,61,.5) 0 99%,transparent) var(--w)}
+.siluet span{background:#fff;color:var(--tinta);font-weight:800;font-size:.92rem;line-height:1.2;padding:.35rem .7rem;border-radius:.4rem;margin-bottom:.8rem}
 .orang-orang h3{font-size:1.5rem;margin:.8rem 0 .2rem}
 .orang-orang p{line-height:1.45;margin-bottom:.8rem}
 .orang-orang .status{margin-top:auto}
