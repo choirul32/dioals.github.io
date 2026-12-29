@@ -44,6 +44,7 @@ main section{padding-block:4rem}
 .tanya a{display:grid;grid-template-columns:5rem 1fr;gap:1.1rem;align-items:center;padding:1rem 0;text-decoration:none;border-bottom:3px solid #d6e2ee;height:100%}
 .tanya a:hover h3{color:var(--terpal-gelap);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.15em}
 .tanya img{width:5rem;height:5rem;object-fit:contain}
+.tanya img[src*="muat_"],.tanya img[src*="ngetem"]{object-fit:cover;border-radius:.7rem}
 .tanya h3{font-size:1.45rem;margin-bottom:.15rem}
 .tanya p{line-height:1.45}
 .kosong{font-weight:800;padding:1rem 0}
@@ -185,3 +186,12 @@ main .kelompok{padding-block:3.2rem}
 .ajak{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center}.ajak h2{margin-bottom:.4rem}
 .ajak a{background:var(--bak);font-weight:800;text-decoration:none;padding:1rem 1.5rem;border-radius:.7rem;border:4px solid var(--tinta)}.ajak a:hover{background:#ffd75e}
 @media (min-width:56.01rem){main>.kelompok:first-child .orang-orang{grid-template-columns:repeat(5,1fr)}}
+
+/* guides */
+.nama h1,.besar{font-size:clamp(2.6rem,6.5vw,4.8rem)}
+.papan{background:#fff;color:var(--tinta);border-radius:.9rem;padding:1.4rem 1.6rem;margin:0}
+.kecil{margin-top:1.4rem;max-width:42rem}
+.tabel{overflow-x:auto}.tabel table{border-collapse:collapse;width:100%;text-align:left}
+.tabel th,.tabel td{padding:.9rem 1.2rem .9rem 0;border-bottom:3px solid #d6e2ee;vertical-align:top}
+.tabel th{font-weight:800}
+@media (max-width:40rem){.tabel thead{display:none}.tabel tr{display:block;padding:.9rem 0;border-bottom:3px solid #d6e2ee}.tabel td{display:block;border:0;padding:.1rem 0}.tabel td:first-child{font-weight:800}}
